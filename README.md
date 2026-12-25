@@ -16,6 +16,8 @@
 
 ### $\color{White}\large{\textbf{Ropa}}$ 
 
+>[*mil novecientos sesentayocho*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf1-mil-novecientos-sesentayocho--1978)
+>
 >[*Blazer-2*](https://github.com/alejandroperilla001/portafolio#colorwhitelargetextbf2--blazer-2)
 >
 >[*Short-1*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf3--short-1)
