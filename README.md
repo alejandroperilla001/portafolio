@@ -16,25 +16,25 @@
 
 ### $\color{White}\large{\textbf{Ropa}}$ 
 
->[*Blazer-2*](https://github.com/alejandroperilla001/portafolio#colorwhitelargetextbf1--blazer-2)
+>[*Blazer-2*](https://github.com/alejandroperilla001/portafolio#colorwhitelargetextbf2--blazer-2)
 >
->[*Short-1*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf2--short-1)
+>[*Short-1*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf3--short-1)
 >
->[*Camisa-2*](https://github.com/alejandroperilla001/portafolio#colorwhitelargetextbf3--camisa-2)
+>[*Camisa-2*](https://github.com/alejandroperilla001/portafolio#colorwhitelargetextbf4--camisa-2)
 >
->[*Camisa-1*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf4--camisa-1)
+>[*Camisa-1*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf5--camisa-1)
 >
->[*Punto abierto*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf5--punto-abierto)
+>[*Punto abierto*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf6--punto-abierto)
 >
->[*Blazer-1*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf6--blazer-1)
+>[*Blazer-1*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf7--blazer-1)
 >
->[*Chaqueta-2*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf7--chaqueta-2)
+>[*Chaqueta-2*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf8--chaqueta-2)
 >
->[*Pantalón-1*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf8--pantal%C3%B3n-1)
+>[*Pantalón-1*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf9--pantal%C3%B3n-1)
 >
->[*Impermeable-1*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf9--impermeable-1)
+>[*Impermeable-1*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf10--impermeable-1)
 >
->[*Pantalón-2*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf10--pantalon-2)
+>[*Pantalón-2*](https://github.com/alejandroperilla001/portafolio/tree/main#colorwhitelargetextbf11--pantalon-2)
 
 -----------------------------------------
 
@@ -58,7 +58,7 @@
 
 ## $\color{White}\Huge{\textbf{Portafolio}}$
 
-### $\color{White}\large{\textbf{1:  1978 // mil novecientos sesentayocho}}$
+### $\color{White}\large{\textbf{1: mil novecientos sesentayocho // 1978}}$
   - **chaqueta sastre + camisa + pantalón + guantes + video(stills)**
 
 ![1978-1](./imagenes/1978-1.png)
