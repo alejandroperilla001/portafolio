@@ -58,7 +58,50 @@
 
 ## $\color{White}\Huge{\textbf{Portafolio}}$
 
-### $\color{White}\large{\textbf{1:  Blazer-2}}$
+### $\color{White}\large{\textbf{1:  1978 // mil novecientos sesentayocho}}$
+  - **chaqueta sastre + video(stills)**
+
+![1978-1](./imagenes/1978-1.png)
+![1978-2](./imagenes/1978-2.jpg)
+![1978-3](./imagenes/1978-3.png)
+
+****Grabado por Plaza de Armas y Pudahuel *(-33.4407892, -70.6498862)* / *(-33.4579346, -70.8555769)*. Las camaras utilizadas fueron una Vixia HF G70 y iPhone SE. Para editar se usó Davinci Resolve (Audio, Color, Montaje).****
+
+****Se creó un recorrido por el metro Universidad de Chile y se eligió una locación en Ciudad de los Valles para grabar.****
+
+- ****Especificaciónes:****
+
+- Chaqueta:
+  - Patrón propio de chaqueta sastre (Chaqueta sastre a medida)
+  - Armado de pecho (Optima y Fieltro)
+  - Ojales hechos a mano
+  - Pespunte a mano en la solapa
+  - Bolsillos con vivos de 5mm y tapeta con pespunte a mano
+
+- Camísa:
+  - Camisa con tratado de ácido sulfurico
+  - Sublimación de Jaime Guzmán
+  - Botones de nácar vintage
+
+- Pantalón:
+  - Pantalón bañado en caucho liquido
+
+- Guante:
+  - Guantes de látex hechos a mano 
+
+>*modelos: esteban/mateo/manuel*
+>
+>*grabación: yo/vic*
+>
+>*edición/color grading: yo*
+>
+>*música: yo (ableton)*
+>
+>[*video completo*](https://www.youtube.com/watch?v=NJNqbdYf4CI) / [*instagram*](https://www.instagram.com/p/Dg08F7Mkbkh/)
+
+-----------------------------------------
+
+### $\color{White}\large{\textbf{2:  Blazer-2}}$
   - **chaqueta sastre + video(stills)**
 
 ![blazer-2-1](./imagenes/blazer-2-1.png)
@@ -88,7 +131,7 @@
 
 -----------------------------------------
 
-### $\color{White}\large{\textbf{2:  Short-1}}$
+### $\color{White}\large{\textbf{3:  Short-1}}$
   - **short deconstruido + video(stills)**
 
 
@@ -120,7 +163,7 @@
 
 -----------------------------------------
 
-### $\color{White}\large{\textbf{3:  Camisa-2}}$
+### $\color{White}\large{\textbf{4:  Camisa-2}}$
   - **pantalón/camisa/gorro/pin + sesión fotográfica/video(stills)**
 
 ![camisa-2-1](./imagenes/camisa-2-1.jpg)
@@ -153,7 +196,7 @@
 
 -----------------------------------------
 
-### $\color{White}\large{\textbf{4:  Camisa-1}}$
+### $\color{White}\large{\textbf{5:  Camisa-1}}$
   - **camisa con cierre curvo + video(stills)**
 
 ![camisa-1-2](./imagenes/camisa-1-2.png)
@@ -183,7 +226,7 @@
 
 -----------------------------------------
 
-### $\color{White}\large{\textbf{5:  Punto abierto}}$
+### $\color{White}\large{\textbf{6:  Punto abierto}}$
   - **conjunto tejido + sesión fotográfica**
 
 ![tejido-1-1](./imagenes/tejido-1-1.jpeg)
@@ -204,7 +247,7 @@
 
 -----------------------------------------
 
-### $\color{White}\large{\textbf{6:  Blazer-1}}$
+### $\color{White}\large{\textbf{7:  Blazer-1}}$
   - **blazer/bolso/falda + video(stills)**
 
 ![blazer-1-3](./imagenes/chaqueta-1-4.jpg)
@@ -236,7 +279,7 @@
 
 -----------------------------------------
 
-### $\color{White}\large{\textbf{7:  Chaqueta-2}}$
+### $\color{White}\large{\textbf{8:  Chaqueta-2}}$
   - **chaqueta mochila + video(stills)**
 
 ![chaqueta-2-1](./imagenes/chaqueta-2-1.jpeg)
@@ -267,7 +310,7 @@
 
 -----------------------------------------
 
-### $\color{White}\large{\textbf{8:  Pantalón-1}}$
+### $\color{White}\large{\textbf{9:  Pantalón-1}}$
   - **pantalón modificado + video(stills)**
 
 ![pantalón-1-1](./imagenes/pantalon-1-1.png)
@@ -296,7 +339,7 @@
 
 -----------------------------------------
 
-### $\color{White}\large{\textbf{9:  Impermeable-1}}$
+### $\color{White}\large{\textbf{10:  Impermeable-1}}$
   - **chaqueta impermeable + video(stills)**
 
 ![impermeable-1-1](./imagenes/chaqueta-3-3.png)
@@ -328,7 +371,7 @@
 
 -----------------------------------------
 
-### $\color{White}\large{\textbf{10:  Pantalón-2}}$
+### $\color{White}\large{\textbf{11:  Pantalón-2}}$
   - **pantalon transparente + sesión fotográfica**
 
 ![pantalon-2-1](./imagenes/pantalon-2-1.png)
