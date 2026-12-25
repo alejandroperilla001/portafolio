@@ -59,7 +59,7 @@
 ## $\color{White}\Huge{\textbf{Portafolio}}$
 
 ### $\color{White}\large{\textbf{1:  1978 // mil novecientos sesentayocho}}$
-  - **chaqueta sastre + video(stills)**
+  - **chaqueta sastre + camisa + pantalón + guantes + video(stills)**
 
 ![1978-1](./imagenes/1978-1.png)
 ![1978-2](./imagenes/1978-2.jpg)
